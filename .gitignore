@@ -1,0 +1,28 @@
+# Ansible temporary files
+*.retry
+.vagrant/
+*.log
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+
+# Pre-commit and linters
+.cache/
+.pre-commit-config.yaml~
+
+# Kustomize build artifacts
+kustomization.yaml.backup
+
+# Vault and secrets
+.vault_pass.txt
+*.enc.yaml
+secrets/
+
+# Binary and temporary files
+*.tar.gz
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
